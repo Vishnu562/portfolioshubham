@@ -220,7 +220,7 @@ export const portfolioData: PortfolioConfig = {
   brandVideos: [
     {
       id: "brand-01",
-      brand: "Kredit.pe",
+      brand: "Hindi",
       title: "",
       description: "",
       src: "/Kredit.pe.MP4",
@@ -229,7 +229,7 @@ export const portfolioData: PortfolioConfig = {
     },
     {
       id: "brand-02",
-      brand: "Hisab.co",
+      brand: "Gujarati",
       title: "",
       description: "",
       src: "/Hisab.co.MP4",
@@ -238,7 +238,7 @@ export const portfolioData: PortfolioConfig = {
     },
     {
       id: "brand-03",
-      brand: "Streetfolio",
+      brand: "English",
       title: "",
       description: "",
       src: "/Streetfolio.MP4",
@@ -247,7 +247,7 @@ export const portfolioData: PortfolioConfig = {
     },
     {
       id: "brand-04",
-      brand: "Gyaan TV",
+      brand: "Hindi",
       title: "",
       description: "",
       src: "/Gyaan%20TV.MP4",
@@ -274,7 +274,7 @@ export const portfolioData: PortfolioConfig = {
     },
     {
       id: "brand-07",
-      brand: "Sahi 1",
+      brand: "Marathi",
       title: "",
       description: "",
       src: "/Sahi%201.MP4",
@@ -283,7 +283,7 @@ export const portfolioData: PortfolioConfig = {
     },
     {
       id: "brand-08",
-      brand: "Sahi 2",
+      brand: "Gujarati",
       title: "",
       description: "",
       src: "/Sahi%202.MP4",
