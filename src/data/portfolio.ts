@@ -283,7 +283,7 @@ export const portfolioData: PortfolioConfig = {
     },
     {
       id: "brand-08",
-      brand: "Gujarati",
+      brand: "Marathi",
       title: "",
       description: "",
       src: "/Sahi%202.MP4",
